@@ -1,0 +1,11 @@
+# Azure Functions Core
+azure-functions
+
+# HTTP requests
+requests
+
+# Database connectivity  
+pyodbc
+
+# Timezone support
+tzdata
