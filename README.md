@@ -33,9 +33,6 @@ train_schedules_belgium/
 │   └── init_schema.sql      # Table creation script
 ├── requirements.txt         # Python dependencies
 ├── host.json                # Function app configuration
-├── local.settings.json      # Local development settings
-├── assets/                  # Project assets and documentation
-├── pbix/                    # Power BI dashboard files
 └── assets/                  # Documentation screenshots
 ```
 
